@@ -13,7 +13,9 @@ Mintloaf logosunun tek kaynağı. Diğer depolar ve sayfalar kopya tutmaz, burad
 | `logo/` | Yalnız yazı | `mintloaf` | `mintloaf-dark` |
 | `lockup/` | Yaprak ve yazı birlikte | `mintloaf` | `mintloaf-dark` |
 
-Her dosya üç biçimde bulunur: `.svg` (web ve README), `.png` (saydam zemin), `.jpg` (dolu zemin; ikonda köşeler kare).
+Her dosya üç biçimde bulunur: `.svg` (web ve README), `.png` (saydam zemin), `.jpg` (beyaz ya da koyu zemin).
+
+`icon/mintloaf-square` köşeleri dolu, kare ikondur. Profil resmi ve uygulama mağazası gibi köşeyi kendisi yuvarlayan yerlerde kullanılır.
 
 ## Adresler
 
