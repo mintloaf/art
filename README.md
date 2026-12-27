@@ -15,7 +15,7 @@ Mintloaf logosunun tek kaynağı. Diğer depolar ve sayfalar kopya tutmaz, burad
 
 Her dosya üç biçimde bulunur: `.svg` (web ve README), `.png` (saydam zemin), `.jpg` (beyaz ya da koyu zemin).
 
-`icon/mintloaf-square` köşeleri dolu, kare ikondur. Profil resmi ve uygulama mağazası gibi köşeyi kendisi yuvarlayan yerlerde kullanılır.
+`icon/mintloaf-square` köşeleri dolu, kare ikondur. Profil resmi ve uygulama mağazası gibi köşeyi kendisi yuvarlayan yerlerde kullanılır. `icon/mintloaf-light` açık kutulu ikondur; yeşil kutunun uymadığı koyu zeminler içindir.
 
 ## Adresler
 
@@ -40,12 +40,12 @@ Dosya adları ve yerleri değişmez; değişirse onları kullanan sayfalarda log
 
 | Renk | Kod |
 | --- | --- |
-| Koyu yeşil, açık zeminde yazı | `#0B4A3E` |
-| Açık nane, koyu zeminde yazı | `#DDFBEF` |
-| Yaprak | `#9BF5D8` → `#2BC496` |
-| Yaprağın zemini | `#137060` → `#07362E` |
+| Yeşil, açık zeminde yazı | `#26804A` |
+| Açık yeşil, koyu zeminde yazı | `#BCE8A6` |
+| Yaprak | `#F6FDEB` → `#BCE8A6` |
+| Yaprağın zemini | `#55B873` → `#26804A` |
 
-Yazı [Figtree](https://github.com/erikdkennedy/figtree) Black ile çizildi (SIL Open Font License). Harfler çizime çevrildi, font gerekmez.
+Yazı [Figtree](https://github.com/erikdkennedy/figtree) SemiBold ile çizildi (SIL Open Font License). Harfler çizime çevrildi, font gerekmez.
 
 ## Kullanım hakkı
 
